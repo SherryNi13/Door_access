@@ -1,0 +1,5 @@
+{
+  "name": "Escape Room: Gesture Code",
+  "description": "An interactive escape room program that uses hand gestures to input a secret door code (1-5-0-2-3).",
+  "requestFramePermissions": ["camera"]
+}
